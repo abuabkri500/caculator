@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 10vh;
+      }
+
+      .calculator {
+        width: 300px;
+        height: 75vh;
+        border-radius: 10px;
+        display: flex;
+        box-shadow: 2px 2px 15px #0000008b;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+      .buttons {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: rgba(255, 255, 255, 0.788);
+      }
+      #display {
+        width: 300px;
+        border-left: none;
+        border-top: none;
+        border-bottom: 2px solid #ccc;
+        border-right: none;
+        height: 15vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      #clear,
+      #double-zero,
+      #divide,
+      #add,
+      #subtract,
+      #multiply,
+      #equals,
+      #decimal,
+      #seven,
+      #eight,
+      #nine,
+      #four,
+      #three,
+      #two,
+      #one,
+      #five,
+      #six {
+        width: 50px;
+        border: 1.3px solid #ccc;
+        height: 50px;
+        background-color: #f0f0f0;
+        border-radius: 15px;
+        font-weight: 600;
+      }
+      #two, #add, #divide, #multiply, #clear, #decimal, #double-zero{
+        background-color: #FFEFD5;
+      }
+      .flex {
+        display: flex;
+        padding: 0 0 0 22.5px;
+        flex-wrap: wrap;
+        gap: 17px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="calculator">
+      <div id="display"></div>
+      <br /><br />
+      <div class="buttons">
+        <div class="flex">
+          <button onclick="clear()" id="clear">C</button>
+          <button onclick="decimal()" id="decimal">.</button>
+          <button onclick="doubleZero()" id="double-zero">=</button>
+          <button onclick="multiply()" id="multiply">&times;</button>
+          <button onclick="subtract()" id="subtract">1</button>
+          <button onclick="five()" id="five">2</button>
+          <button onclick="equals()" id="equals">3</button>
+          <button onclick="divide()" id="divide">&divide;</button>
+          <button onclick="seven()" id="seven">4</button>
+          <button onclick="eight()" id="eight">5</button>
+          <button onclick="nine()" id="nine">6</button>
+          <button onclick="add()" id="add">+</button>
+          <button onclick="four()" id="four">7</button>
+          <button onclick="six()" id="six">8</button>
+          <button onclick="one()" id="one">9</button>
+          <button onclick="two()" id="two">-</button>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          <button onclick="three()" id="three">0</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+<script>
+    
+    function clear(params) {
+        document.getElementById('display').innerHTML = ""
+    } 
+    function decimal(params) {
+        document.getElementById('display').innerHTML = "."
+    } 
+    function doubleZero(params) {
+        document.getElementById('display').innerHTML = ""
+    } 
+    function multiply(params) {
+        document.getElementById('display').innerHTML = "*"
+    } 
+    function subtract(params) {
+        document.getElementById('display').innerHTML = 1
+    } 
+    function five(params) {
+        document.getElementById('display').innerHTML = 2
+    } 
+    function equals(params) {
+        document.getElementById('display').innerHTML = 3
+    } 
+    function divide(params) {
+        document.getElementById('display').innerHTML = "/"
+    } 
+    function seven(params) {
+        document.getElementById('display').innerHTML = 4
+    } 
+    function eight(params) {
+        document.getElementById('display').innerHTML = 5
+    } 
+    function nine(params) {
+        document.getElementById('display').innerHTML = 6
+    } 
+    function add(params) {
+        document.getElementById('display').innerHTML = "+"
+    } 
+    function four(params) {
+        document.getElementById('display').innerHTML = 7
+    } 
+    function six(params) {
+        document.getElementById('display').innerHTML = 8
+    } 
+    function one(params) {
+        document.getElementById('display').innerHTML = 9
+    } 
+    function two(params) {
+        document.getElementById('display').innerHTML = "-"
+    } 
+    function three(params) {
+        document.getElementById('display').innerHTML = 0
+    }
+</script>
